@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megha Singh | Portfolio</title>
+  <style>
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0d0b2d;
+      color: #e4e4f7;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: #9d8cff;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: #ffffff;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1a1446, #3a1c71, #2f80ed);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+      border-bottom: 2px solid #5f4bb6;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 12%;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      color: #b7aaff;
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      width: 70px;
+      height: 3px;
+      background: #5f4bb6;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 5px;
+    }
+
+    /* About */
+    #about p {
+      font-size: 1.1rem;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+      color: #d3d1f0;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .skill {
+      background: linear-gradient(135deg, #3a1c71, #2f80ed);
+      padding: 12px 25px;
+      border-radius: 30px;
+      color: white;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: #1b1742;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+      background: #261e59;
+    }
+
+    .project h3 {
+      color: #9d8cff;
+      margin-bottom: 10px;
+    }
+
+    /* Certifications */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #1b1742;
+      margin: 12px 0;
+      padding: 14px 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+      transition: background 0.3s;
+    }
+
+    ul li:hover {
+      background: #261e59;
+    }
+
+    /* Contact */
+    #contact {
+      background: linear-gradient(135deg, #2f80ed, #3a1c71);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    #contact a {
+      color: #fff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Megha Singh</h1>
+    <p>B.Tech CSE | AI & Machine Learning Enthusiast</p>
+    <p>✉️ singhmegha909@gmail.com</p>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science undergraduate passionate about Artificial Intelligence and Machine Learning. 
+      With skills in Python, SQL, C++, and modern AI/ML tools, I love building intelligent systems, 
+      exploring NLP applications, and applying technology to solve real-world problems. 
+      My goal is to grow into a confident AI engineer while contributing to projects that create meaningful impact.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">Python</div>
+      <div class="skill">C++</div>
+      <div class="skill">SQL</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">scikit-learn</div>
+      <div class="skill">pandas</div>
+      <div class="skill">NumPy</div>
+      <div class="skill">NLP</div>
+      <div class="skill">HTML/CSS/JS</div>
+      <div class="skill">Git</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>
+          Designed and developed a personal portfolio using HTML and CSS.  
+          Showcases projects, skills, and certifications with a modern design.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Student Database Management</h3>
+        <p>
+          Created a SQL + Python-based system for managing student data.  
+          Includes adding, searching, and updating student records efficiently.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Sentiment Analysis Chatbot</h3>
+        <p>
+          Developed a chatbot that detects sentiment from user input using NLP techniques. 
+          Implemented with Python, NLTK, and ML classification. 
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Machine Learning – Stanford University (Coursera, Andrew Ng)</li>
+      <li>AI for Everyone – Coursera</li>
+      <li>Python for Data Science – CognitiveClass.ai</li>
+      <li>Deep Learning Basics – Great Learning</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you'd like to collaborate or hire me, feel free to reach out!</p>
+    <p>✉️ <a href="mailto:singhmegha909@gmail.com">singhmegha909@gmail.com</a></p>
+  </section>
+
+</body>
+</html>
